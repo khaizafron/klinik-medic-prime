@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ms">
+  <head>
+    <script>
+      (function () {
+        var GTM_ID = 'G-6Z20KGF3JC';
+        var loaded = false;
+
+        function loadAnalytics() {
+          if (loaded) return;
+          loaded = true;
+
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = window.gtag || function () {
+            window.dataLayer.push(arguments);
+          };
+
+          var script = document.createElement('script');
+          script.async = true;
+          script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GTM_ID;
+          document.head.appendChild(script);
+
+          window.gtag('js', new Date());
+          window.gtag('config', GTM_ID);
+        }
+
+        function scheduleAnalyticsLoad() {
+          if ('requestIdleCallback' in window) {
+            window.requestIdleCallback(loadAnalytics, { timeout: 3000 });
+          } else {
+            window.setTimeout(loadAnalytics, 2500);
+          }
+        }
+
+        if (document.readyState === 'complete') {
+          scheduleAnalyticsLoad();
+        } else {
+          window.addEventListener('load', scheduleAnalyticsLoad, { once: true });
+        }
+      })();
+    </script>
+    <meta charset="UTF-8" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/logo.webp" />
+    <link rel="apple-touch-icon" href="/logo.webp" />
+
+    <!-- Mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>Klinik Medic Prime Seksyen 15 Shah Alam | Kesihatan Primer & Pekerjaan</title>
+    <meta name="description" content="Klinik Medic Prime Seksyen 15 Shah Alam menyediakan rawatan kesihatan primer, perkhidmatan kesihatan pekerjaan, FOMEMA, saringan perubatan korporat, X-Ray, ECG, dan panel PMCare di Shah Alam." />
+    <meta name="keywords" content="Klinik Shah Alam, Klinik Seksyen 15 Shah Alam, Medical Check-Up Shah Alam, FOMEMA Shah Alam, Occupational Health Shah Alam, X-Ray Shah Alam, ECG Shah Alam, Corporate Health Screening Shah Alam, Klinik Medic Prime" />
+    <meta name="author" content="Klinik Medic Prime Seksyen 15 Shah Alam" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.medicprime.com.my" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Klinik Medic Prime Seksyen 15 Shah Alam" />
+    <meta property="og:description" content="Penyedia Kesihatan Primer, Kesihatan Pekerjaan & Saringan Perubatan Korporat yang dipercayai di Shah Alam." />
+    <meta property="og:image" content="https://www.medicprime.com.my/logo.webp" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.medicprime.com.my" />
+    <meta property="og:locale" content="ms_MY" />
+
+    <!-- JSON-LD Structured Data (LOCAL SEO) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "Klinik Medic Prime Seksyen 15 Shah Alam",
+      "description": "Klinik Kesihatan Primer, Perkhidmatan Kesihatan Pekerjaan, dan Pusat Saringan Perubatan Korporat di Seksyen 15 Shah Alam, Selangor.",
+      "url": "https://www.medicprime.com.my",
+      "telephone": "+603-55456060",
+      "email": "medicprimesek15@yahoo.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Dataran Otomobil, 60G, Jalan Pahat, G15/G, Persiaran Selangor, Seksyen 15",
+        "addressLocality": "Shah Alam",
+        "postalCode": "40200",
+        "addressRegion": "Selangor",
+        "addressCountry": "MY"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "3.0645",
+        "longitude": "101.5278"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Dato' Dr. Simon Mariasusai"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Sunday"],
+          "opens": "09:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "closes": "00:00",
+          "opens": "00:00"
+        }
+      ],
+      "sameAs": [
+        "https://maps.google.com/?cid=1234567890"
+      ]
+    }
+    </script>
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#0F4C81" />
+
+    <!-- Hero preload -->
+    <link rel="preload" as="image" href="/whatsapp.png" fetchpriority="high" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://plus.unsplash.com" />
+    <link rel="preconnect" href="https://api.dicebear.com" />
+
+    <!-- Fonts -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/Inter-Variable.woff2" crossorigin="anonymous" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <!-- Elfsight Google Reviews Script -->
+    <script src="https://elfsightcdn.com/platform.js" async></script>
+  </body>
+</html>
